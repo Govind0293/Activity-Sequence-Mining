@@ -1,0 +1,926 @@
+{
+  "sklearn_version": "1.9.1",
+  "random_state": 42,
+  "train_base_rate": 0.3535714285714286,
+  "event_count_threshold": 18,
+  "vocab": [
+    "Activity Rescheduling",
+    "Change Order Issued",
+    "Concrete Pouring Delay",
+    "Design Approval Delay",
+    "Drawing Revision",
+    "Equipment Breakdown",
+    "Equipment Maintenance",
+    "Foundation Work Delay",
+    "Labour Shortage",
+    "Material Inspection Failure",
+    "Material Procurement Delay",
+    "Permit Delay",
+    "Quality Inspection Failure",
+    "Reduced Work Progress",
+    "Reinspection",
+    "Resource Shortage",
+    "Rework Required",
+    "Site Access Restriction",
+    "Site Work Interruption",
+    "Weather Interruption"
+  ],
+  "top_single_rules": [
+    {
+      "pattern": [
+        "Quality Inspection Failure"
+      ],
+      "len": 1,
+      "delayed": 123,
+      "conf": 0.5082644628099173,
+      "lift": 1.4375156523916852
+    },
+    {
+      "pattern": [
+        "Concrete Pouring Delay"
+      ],
+      "len": 1,
+      "delayed": 106,
+      "conf": 0.49765258215962443,
+      "lift": 1.407502252572675
+    },
+    {
+      "pattern": [
+        "Foundation Work Delay"
+      ],
+      "len": 1,
+      "delayed": 98,
+      "conf": 0.47804878048780486,
+      "lift": 1.3520571569352056
+    },
+    {
+      "pattern": [
+        "Reduced Work Progress"
+      ],
+      "len": 1,
+      "delayed": 134,
+      "conf": 0.46689895470383275,
+      "lift": 1.3205222961320522
+    },
+    {
+      "pattern": [
+        "Equipment Maintenance"
+      ],
+      "len": 1,
+      "delayed": 147,
+      "conf": 0.45652173913043476,
+      "lift": 1.2911725955204214
+    },
+    {
+      "pattern": [
+        "Resource Shortage"
+      ],
+      "len": 1,
+      "delayed": 130,
+      "conf": 0.45614035087719296,
+      "lift": 1.2900939216728688
+    },
+    {
+      "pattern": [
+        "Rework Required"
+      ],
+      "len": 1,
+      "delayed": 150,
+      "conf": 0.45317220543806647,
+      "lift": 1.2816991668955415
+    },
+    {
+      "pattern": [
+        "Reinspection"
+      ],
+      "len": 1,
+      "delayed": 113,
+      "conf": 0.452,
+      "lift": 1.2783838383838384
+    },
+    {
+      "pattern": [
+        "Labour Shortage"
+      ],
+      "len": 1,
+      "delayed": 133,
+      "conf": 0.4418604651162791,
+      "lift": 1.2497063659854357
+    },
+    {
+      "pattern": [
+        "Change Order Issued"
+      ],
+      "len": 1,
+      "delayed": 107,
+      "conf": 0.4349593495934959,
+      "lift": 1.230188059456352
+    }
+  ],
+  "top_multi_rules_50": [
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Drawing Revision",
+        "Rework Required"
+      ],
+      "len": 3,
+      "delayed": 64,
+      "conf": 0.7529411764705882,
+      "lift": 2.1295306001188354
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Quality Inspection Failure",
+        "Material Inspection Failure"
+      ],
+      "len": 4,
+      "delayed": 68,
+      "conf": 0.7472527472527473,
+      "lift": 2.1134421134421135
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Material Inspection Failure"
+      ],
+      "len": 5,
+      "delayed": 65,
+      "conf": 0.7303370786516854,
+      "lift": 2.065599818408807
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Design Approval Delay",
+        "Activity Rescheduling",
+        "Weather Interruption",
+        "Equipment Maintenance"
+      ],
+      "len": 5,
+      "delayed": 62,
+      "conf": 0.7294117647058823,
+      "lift": 2.0629827688651217
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Equipment Maintenance"
+      ],
+      "len": 5,
+      "delayed": 63,
+      "conf": 0.7241379310344828,
+      "lift": 2.0480668756530824
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Material Procurement Delay"
+      ],
+      "len": 4,
+      "delayed": 62,
+      "conf": 0.7209302325581395,
+      "lift": 2.0389945971341317
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Reinspection",
+        "Reduced Work Progress",
+        "Activity Rescheduling"
+      ],
+      "len": 4,
+      "delayed": 64,
+      "conf": 0.7191011235955056,
+      "lift": 2.033821359664056
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Material Inspection Failure"
+      ],
+      "len": 5,
+      "delayed": 71,
+      "conf": 0.7171717171717171,
+      "lift": 2.0283644526068767
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Rework Required",
+        "Material Inspection Failure"
+      ],
+      "len": 5,
+      "delayed": 70,
+      "conf": 0.7142857142857143,
+      "lift": 2.0202020202020203
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Material Inspection Failure",
+        "Activity Rescheduling"
+      ],
+      "len": 5,
+      "delayed": 65,
+      "conf": 0.7142857142857143,
+      "lift": 2.0202020202020203
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Material Procurement Delay",
+        "Rework Required"
+      ],
+      "len": 4,
+      "delayed": 64,
+      "conf": 0.7111111111111111,
+      "lift": 2.011223344556678
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Material Procurement Delay",
+        "Activity Rescheduling"
+      ],
+      "len": 4,
+      "delayed": 66,
+      "conf": 0.7096774193548387,
+      "lift": 2.007168458781362
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Resource Shortage",
+        "Equipment Maintenance"
+      ],
+      "len": 4,
+      "delayed": 61,
+      "conf": 0.7093023255813954,
+      "lift": 2.006107587502936
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Reduced Work Progress",
+        "Material Inspection Failure"
+      ],
+      "len": 4,
+      "delayed": 73,
+      "conf": 0.7087378640776699,
+      "lift": 2.004511130724723
+    },
+    {
+      "pattern": [
+        "Drawing Revision",
+        "Material Procurement Delay",
+        "Resource Shortage",
+        "Equipment Maintenance"
+      ],
+      "len": 4,
+      "delayed": 70,
+      "conf": 0.7070707070707071,
+      "lift": 1.9997959391898785
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Equipment Maintenance",
+        "Labour Shortage",
+        "Reduced Work Progress"
+      ],
+      "len": 4,
+      "delayed": 60,
+      "conf": 0.7058823529411765,
+      "lift": 1.9964349376114081
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Design Approval Delay",
+        "Activity Rescheduling",
+        "Material Inspection Failure",
+        "Activity Rescheduling"
+      ],
+      "len": 5,
+      "delayed": 64,
+      "conf": 0.7032967032967034,
+      "lift": 1.9891219891219891
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Drawing Revision",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Material Inspection Failure"
+      ],
+      "len": 5,
+      "delayed": 59,
+      "conf": 0.7023809523809523,
+      "lift": 1.9865319865319864
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Design Approval Delay",
+        "Activity Rescheduling",
+        "Weather Interruption",
+        "Labour Shortage"
+      ],
+      "len": 5,
+      "delayed": 61,
+      "conf": 0.7011494252873564,
+      "lift": 1.9830488796006036
+    },
+    {
+      "pattern": [
+        "Drawing Revision",
+        "Drawing Revision",
+        "Design Approval Delay",
+        "Site Work Interruption",
+        "Material Inspection Failure"
+      ],
+      "len": 5,
+      "delayed": 65,
+      "conf": 0.6989247311827957,
+      "lift": 1.976756815466493
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Reinspection",
+        "Reduced Work Progress"
+      ],
+      "len": 4,
+      "delayed": 65,
+      "conf": 0.6989247311827957,
+      "lift": 1.976756815466493
+    },
+    {
+      "pattern": [
+        "Drawing Revision",
+        "Material Procurement Delay",
+        "Weather Interruption",
+        "Resource Shortage",
+        "Activity Rescheduling"
+      ],
+      "len": 5,
+      "delayed": 60,
+      "conf": 0.6976744186046512,
+      "lift": 1.9732205778717407
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Reduced Work Progress",
+        "Activity Rescheduling"
+      ],
+      "len": 5,
+      "delayed": 60,
+      "conf": 0.6976744186046512,
+      "lift": 1.9732205778717407
+    },
+    {
+      "pattern": [
+        "Rework Required",
+        "Material Procurement Delay",
+        "Material Inspection Failure"
+      ],
+      "len": 3,
+      "delayed": 60,
+      "conf": 0.6976744186046512,
+      "lift": 1.9732205778717407
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Material Inspection Failure",
+        "Activity Rescheduling"
+      ],
+      "len": 5,
+      "delayed": 64,
+      "conf": 0.6956521739130435,
+      "lift": 1.9675010979358805
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Material Inspection Failure",
+        "Resource Shortage"
+      ],
+      "len": 5,
+      "delayed": 59,
+      "conf": 0.6941176470588235,
+      "lift": 1.9631610219845512
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Weather Interruption",
+        "Equipment Maintenance"
+      ],
+      "len": 4,
+      "delayed": 68,
+      "conf": 0.6938775510204082,
+      "lift": 1.9624819624819623
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Quality Inspection Failure",
+        "Material Inspection Failure"
+      ],
+      "len": 3,
+      "delayed": 61,
+      "conf": 0.6931818181818182,
+      "lift": 1.960514233241506
+    },
+    {
+      "pattern": [
+        "Activity Rescheduling",
+        "Reduced Work Progress",
+        "Material Inspection Failure"
+      ],
+      "len": 3,
+      "delayed": 61,
+      "conf": 0.6931818181818182,
+      "lift": 1.960514233241506
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Weather Interruption",
+        "Equipment Maintenance",
+        "Weather Interruption"
+      ],
+      "len": 6,
+      "delayed": 63,
+      "conf": 0.6923076923076923,
+      "lift": 1.958041958041958
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Resource Shortage",
+        "Labour Shortage",
+        "Activity Rescheduling"
+      ],
+      "len": 4,
+      "delayed": 63,
+      "conf": 0.6923076923076923,
+      "lift": 1.958041958041958
+    },
+    {
+      "pattern": [
+        "Site Work Interruption",
+        "Quality Inspection Failure",
+        "Material Inspection Failure"
+      ],
+      "len": 3,
+      "delayed": 65,
+      "conf": 0.6914893617021277,
+      "lift": 1.9557274876423814
+    },
+    {
+      "pattern": [
+        "Concrete Pouring Delay",
+        "Activity Rescheduling",
+        "Activity Rescheduling"
+      ],
+      "len": 3,
+      "delayed": 58,
+      "conf": 0.6904761904761905,
+      "lift": 1.9528619528619526
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Quality Inspection Failure",
+        "Material Inspection Failure"
+      ],
+      "len": 4,
+      "delayed": 60,
+      "conf": 0.6896551724137931,
+      "lift": 1.9505398815743644
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Site Work Interruption",
+        "Equipment Maintenance",
+        "Rework Required",
+        "Activity Rescheduling"
+      ],
+      "len": 5,
+      "delayed": 60,
+      "conf": 0.6896551724137931,
+      "lift": 1.9505398815743644
+    },
+    {
+      "pattern": [
+        "Drawing Revision",
+        "Rework Required",
+        "Activity Rescheduling",
+        "Site Work Interruption"
+      ],
+      "len": 4,
+      "delayed": 62,
+      "conf": 0.6888888888888889,
+      "lift": 1.9483726150392815
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Reduced Work Progress",
+        "Activity Rescheduling"
+      ],
+      "len": 4,
+      "delayed": 73,
+      "conf": 0.6886792452830188,
+      "lift": 1.94777968362874
+    },
+    {
+      "pattern": [
+        "Drawing Revision",
+        "Material Procurement Delay",
+        "Resource Shortage",
+        "Resource Shortage"
+      ],
+      "len": 4,
+      "delayed": 64,
+      "conf": 0.6881720430107527,
+      "lift": 1.9463451721516238
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Design Approval Delay",
+        "Weather Interruption",
+        "Resource Shortage"
+      ],
+      "len": 4,
+      "delayed": 64,
+      "conf": 0.6881720430107527,
+      "lift": 1.9463451721516238
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Resource Shortage",
+        "Resource Shortage"
+      ],
+      "len": 3,
+      "delayed": 70,
+      "conf": 0.6862745098039216,
+      "lift": 1.9409784115666469
+    },
+    {
+      "pattern": [
+        "Drawing Revision",
+        "Quality Inspection Failure",
+        "Rework Required",
+        "Activity Rescheduling"
+      ],
+      "len": 4,
+      "delayed": 59,
+      "conf": 0.686046511627907,
+      "lift": 1.940333568240545
+    },
+    {
+      "pattern": [
+        "Concrete Pouring Delay",
+        "Reduced Work Progress",
+        "Activity Rescheduling"
+      ],
+      "len": 3,
+      "delayed": 59,
+      "conf": 0.686046511627907,
+      "lift": 1.940333568240545
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Material Inspection Failure"
+      ],
+      "len": 4,
+      "delayed": 85,
+      "conf": 0.6854838709677419,
+      "lift": 1.9387422613229062
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Rework Required",
+        "Reduced Work Progress",
+        "Activity Rescheduling"
+      ],
+      "len": 5,
+      "delayed": 61,
+      "conf": 0.6853932584269663,
+      "lift": 1.9384859834298036
+    },
+    {
+      "pattern": [
+        "Reinspection",
+        "Reduced Work Progress",
+        "Activity Rescheduling"
+      ],
+      "len": 3,
+      "delayed": 74,
+      "conf": 0.6851851851851852,
+      "lift": 1.937897493453049
+    },
+    {
+      "pattern": [
+        "Drawing Revision",
+        "Material Procurement Delay",
+        "Material Procurement Delay",
+        "Reduced Work Progress",
+        "Material Inspection Failure"
+      ],
+      "len": 5,
+      "delayed": 63,
+      "conf": 0.6847826086956522,
+      "lift": 1.9367588932806323
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Rework Required",
+        "Reduced Work Progress",
+        "Activity Rescheduling"
+      ],
+      "len": 4,
+      "delayed": 63,
+      "conf": 0.6847826086956522,
+      "lift": 1.9367588932806323
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Weather Interruption",
+        "Resource Shortage",
+        "Activity Rescheduling"
+      ],
+      "len": 4,
+      "delayed": 63,
+      "conf": 0.6847826086956522,
+      "lift": 1.9367588932806323
+    },
+    {
+      "pattern": [
+        "Material Procurement Delay",
+        "Resource Shortage",
+        "Equipment Maintenance"
+      ],
+      "len": 3,
+      "delayed": 76,
+      "conf": 0.6846846846846847,
+      "lift": 1.9364819364819363
+    },
+    {
+      "pattern": [
+        "Design Approval Delay",
+        "Material Procurement Delay",
+        "Activity Rescheduling",
+        "Weather Interruption",
+        "Equipment Maintenance"
+      ],
+      "len": 5,
+      "delayed": 65,
+      "conf": 0.6842105263157895,
+      "lift": 1.9351408825093035
+    }
+  ],
+  "hybrid_top30_patterns": [
+    [
+      "Material Procurement Delay",
+      "Drawing Revision",
+      "Rework Required"
+    ],
+    [
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Quality Inspection Failure",
+      "Material Inspection Failure"
+    ],
+    [
+      "Design Approval Delay",
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Material Inspection Failure"
+    ],
+    [
+      "Design Approval Delay",
+      "Design Approval Delay",
+      "Activity Rescheduling",
+      "Weather Interruption",
+      "Equipment Maintenance"
+    ],
+    [
+      "Design Approval Delay",
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Equipment Maintenance"
+    ],
+    [
+      "Design Approval Delay",
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Material Procurement Delay"
+    ],
+    [
+      "Material Procurement Delay",
+      "Reinspection",
+      "Reduced Work Progress",
+      "Activity Rescheduling"
+    ],
+    [
+      "Design Approval Delay",
+      "Design Approval Delay",
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Material Inspection Failure"
+    ],
+    [
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Rework Required",
+      "Material Inspection Failure"
+    ],
+    [
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Material Inspection Failure",
+      "Activity Rescheduling"
+    ],
+    [
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Material Procurement Delay",
+      "Rework Required"
+    ],
+    [
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Material Procurement Delay",
+      "Activity Rescheduling"
+    ],
+    [
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Resource Shortage",
+      "Equipment Maintenance"
+    ],
+    [
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Reduced Work Progress",
+      "Material Inspection Failure"
+    ],
+    [
+      "Drawing Revision",
+      "Material Procurement Delay",
+      "Resource Shortage",
+      "Equipment Maintenance"
+    ],
+    [
+      "Material Procurement Delay",
+      "Equipment Maintenance",
+      "Labour Shortage",
+      "Reduced Work Progress"
+    ],
+    [
+      "Design Approval Delay",
+      "Design Approval Delay",
+      "Activity Rescheduling",
+      "Material Inspection Failure",
+      "Activity Rescheduling"
+    ],
+    [
+      "Design Approval Delay",
+      "Drawing Revision",
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Material Inspection Failure"
+    ],
+    [
+      "Design Approval Delay",
+      "Design Approval Delay",
+      "Activity Rescheduling",
+      "Weather Interruption",
+      "Labour Shortage"
+    ],
+    [
+      "Drawing Revision",
+      "Drawing Revision",
+      "Design Approval Delay",
+      "Site Work Interruption",
+      "Material Inspection Failure"
+    ],
+    [
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Reinspection",
+      "Reduced Work Progress"
+    ],
+    [
+      "Drawing Revision",
+      "Material Procurement Delay",
+      "Weather Interruption",
+      "Resource Shortage",
+      "Activity Rescheduling"
+    ],
+    [
+      "Design Approval Delay",
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Reduced Work Progress",
+      "Activity Rescheduling"
+    ],
+    [
+      "Rework Required",
+      "Material Procurement Delay",
+      "Material Inspection Failure"
+    ],
+    [
+      "Design Approval Delay",
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Material Inspection Failure",
+      "Activity Rescheduling"
+    ],
+    [
+      "Design Approval Delay",
+      "Material Procurement Delay",
+      "Material Procurement Delay",
+      "Material Inspection Failure",
+      "Resource Shortage"
+    ],
+    [
+      "Material Procurement Delay",
+      "Activity Rescheduling",
+      "Weather Interruption",
+      "Equipment Maintenance"
+    ],
+    [
+      "Design Approval Delay",
+      "Quality Inspection Failure",
+      "Material Inspection Failure"
+    ],
+    [
+      "Activity Rescheduling",
+      "Reduced Work Progress",
+      "Material Inspection Failure"
+    ],
+    [
+      "Design Approval Delay",
+      "Design Approval Delay",
+      "Material Procurement Delay",
+      "Weather Interruption",
+      "Equipment Maintenance",
+      "Weather Interruption"
+    ]
+  ]
+}

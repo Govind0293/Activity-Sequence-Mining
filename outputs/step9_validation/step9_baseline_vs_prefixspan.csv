@@ -1,0 +1,7 @@
+method,TP,FP,FN,TN,precision,recall,f1_score,accuracy,specificity,median_tp_lead_days
+Baseline A: Reactive Slip Counting (Step 5),0,0,33,107,0.0,0.0,0.0,0.7643,1.0,0.0
+Baseline B: Prior Milestone-Slip Heuristic,21,9,12,98,0.7,0.6364,0.6667,0.85,0.9159,294.0
+PrefixSpan Warning Rules (Top-5 Train),10,21,23,86,0.3226,0.303,0.3125,0.6857,0.8037,365.0
+PrefixSpan Warning Rules (Top-10 Train),14,34,19,73,0.2917,0.4242,0.3457,0.6214,0.6822,281.5
+PrefixSpan Warning Rules (Top-20 Train),23,40,10,67,0.3651,0.697,0.4792,0.6429,0.6262,228.0
+PrefixSpan Warning Rules (Top-50 Train),28,61,5,46,0.3146,0.8485,0.459,0.5286,0.4299,229.5

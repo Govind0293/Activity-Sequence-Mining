@@ -1,0 +1,16 @@
+{
+  "dataset_type": "SYNTHETIC",
+  "delay_threshold_days": 7,
+  "total_projects": 100,
+  "total_milestones": 700,
+  "delayed_milestones": 231,
+  "not_delayed_milestones": 469,
+  "delayed_milestone_pct": 33.0,
+  "moderate_delay_count": 107,
+  "severe_delay_count": 124,
+  "overall_mean_delay_days": 8.51,
+  "overall_median_delay_days": 1.0,
+  "delayed_only_mean_days": 28.65,
+  "delayed_only_median_days": 22.0,
+  "baseline_advance_warning_lead_time_days": 0.0
+}

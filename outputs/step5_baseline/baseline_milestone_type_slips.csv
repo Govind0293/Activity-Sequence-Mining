@@ -1,0 +1,13 @@
+milestone_name,total_milestones,delayed_count,on_time_count,minor_count,moderate_count,severe_count,mean_delay_days,median_delay_days,max_delay_days,delayed_%
+Mechanical Erection Complete,16,9,6,1,7,2,10.38,9.5,58,56.25
+Systems Installation Complete,100,47,42,11,20,27,13.05,5.0,82,47.0
+Testing and Commissioning Complete,100,47,36,17,22,25,12.93,4.0,128,47.0
+Project Handover,100,46,38,16,21,25,13.07,5.0,104,46.0
+Superstructure Complete,16,7,6,3,1,6,15.06,2.5,69,43.75
+Structural Frame Complete,24,9,12,3,3,6,13.54,1.0,65,37.5
+Foundation Complete,100,31,51,18,12,19,7.77,0.0,72,31.0
+Pipeline Installation Complete,16,4,7,5,4,0,2.75,1.0,21,25.0
+Airfield Paving Complete,10,2,8,0,0,2,3.4,-4.0,41,20.0
+Site Mobilisation Complete,100,19,59,22,13,6,3.09,0.0,75,19.0
+Pavement Works Complete,18,3,9,6,1,2,3.83,0.5,42,16.67
+Design Approval Sign-off,100,7,64,29,3,4,0.89,-0.5,40,7.0

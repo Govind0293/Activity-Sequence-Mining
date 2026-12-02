@@ -1,0 +1,101 @@
+project_id,project_name,project_type,project_status,total_milestones,delayed_milestones,moderate_delays,severe_delays,mean_ms_delay_days,max_ms_delay_days,cumulative_positive_slip_days,slip_rate_%
+PRJ-036,Ashgrove Estuary Bridge,Bridge,Completed - Delayed,7,7,0,7,38.0,60,266,100.0
+PRJ-068,Redfern Rail Overbridge,Bridge,Completed - Delayed,7,7,1,6,43.29,87,303,100.0
+PRJ-040,Windmere Mixed-Use Block,Building,Completed - Delayed,7,6,0,6,57.14,82,403,85.7
+PRJ-090,Ashgrove Processing Plant,Industrial Facility,Completed - Delayed,7,6,0,6,41.57,67,291,85.7
+PRJ-031,Fenwick Office Campus,Building,Completed - Delayed,7,6,0,6,25.29,42,177,85.7
+PRJ-066,Dunmore Office Campus,Building,Completed - Delayed,7,6,1,5,37.57,75,263,85.7
+PRJ-010,Rookwood Cargo Apron Development,Airport,Completed - Delayed,7,6,1,5,32.0,56,224,85.7
+PRJ-049,Ashgrove Office Campus,Building,Completed - Delayed,7,6,1,5,30.71,50,218,85.7
+PRJ-074,Ironvale Water Main Replacement,Utility,Completed - Delayed,7,6,3,3,22.43,40,157,85.7
+PRJ-048,Blackwater Cold Storage Complex,Industrial Facility,Completed - Delayed,7,6,4,2,20.14,44,145,85.7
+PRJ-003,Brightwater Power Cable Corridor,Utility,Completed - Delayed,7,6,4,2,16.0,29,112,85.7
+PRJ-004,Silverbrook Residential Complex,Building,Completed - Delayed,7,5,0,5,34.86,65,245,71.4
+PRJ-017,Tidewater Rail Overbridge,Bridge,Completed - Delayed,7,5,1,4,29.43,72,210,71.4
+PRJ-075,Redfern Viaduct,Bridge,Completed - Delayed,7,5,1,4,17.71,40,130,71.4
+PRJ-022,Windmere Residential Complex,Building,Completed - Delayed,7,5,2,3,20.71,55,149,71.4
+PRJ-027,Elmstead Runway Rehabilitation,Airport,Completed - Delayed,7,5,2,3,17.29,36,127,71.4
+PRJ-038,Quarry Hill Viaduct,Bridge,Completed - Delayed,7,5,2,3,16.43,35,115,71.4
+PRJ-034,Quarry Hill Processing Plant,Industrial Facility,Completed - On Time,7,5,3,2,16.29,40,114,71.4
+PRJ-046,Oakhurst Processing Plant,Industrial Facility,Completed - On Time,7,5,4,1,9.86,25,69,71.4
+PRJ-061,Sunvale Bypass Highway,Road,Completed - Delayed,7,4,0,4,46.43,128,329,57.1
+PRJ-054,Redfern Cable-Stayed Bridge,Bridge,Completed - Delayed,7,4,0,4,31.14,72,227,57.1
+PRJ-045,Kestrel University Library,Building,Completed - Delayed,7,4,1,3,13.86,39,112,57.1
+PRJ-033,Lakemont Substation Complex,Industrial Facility,Completed - Delayed,7,4,2,2,14.29,43,101,57.1
+PRJ-056,Kestrel Flyover Corridor,Road,Completed - On Time,7,4,2,2,13.71,43,100,57.1
+PRJ-005,Sunvale Processing Plant,Industrial Facility,Completed - On Time,7,4,2,2,15.86,40,111,57.1
+PRJ-097,Harrowgate Water Main Replacement,Utility,Completed - Delayed,7,4,3,1,9.43,27,69,57.1
+PRJ-008,Halden Processing Plant,Industrial Facility,Completed - On Time,7,4,3,1,8.86,25,64,57.1
+PRJ-064,Greymoor Processing Plant,Industrial Facility,Completed - On Time,7,4,4,0,8.14,19,57,57.1
+PRJ-085,Tidewater Water Main Replacement,Utility,Completed - Delayed,7,4,4,0,9.43,16,66,57.1
+PRJ-059,Quarry Hill Mixed-Use Block,Building,Completed - Delayed,7,4,4,0,6.43,15,45,57.1
+PRJ-024,Redfern Water Main Replacement,Utility,Completed - On Time,7,4,4,0,6.43,14,45,57.1
+PRJ-093,Northgate Commercial Tower,Building,Completed - Delayed,7,4,4,0,7.14,12,50,57.1
+PRJ-018,Copperfield Stormwater Drainage Upgrade,Utility,Completed - Delayed,7,3,0,3,21.14,54,150,42.9
+PRJ-099,Eastmere Residential Complex,Building,Completed - Delayed,7,3,0,3,16.29,49,115,42.9
+PRJ-044,Greymoor Expressway Section,Road,Completed - Delayed,7,3,0,3,13.29,44,97,42.9
+PRJ-016,Oldmoor Cable-Stayed Bridge,Bridge,Completed - Delayed,7,3,0,3,11.71,41,94,42.9
+PRJ-091,Lakemont Sewer Network Extension,Utility,Completed - Delayed,7,3,2,1,8.29,35,66,42.9
+PRJ-088,Ironvale Terminal Expansion,Airport,Completed - Delayed,7,3,2,1,9.29,32,68,42.9
+PRJ-028,Oakhurst Bypass Highway,Road,Completed - Delayed,7,3,2,1,7.71,31,66,42.9
+PRJ-073,Eastmere Cable-Stayed Bridge,Bridge,Completed - On Time,7,3,2,1,7.86,27,56,42.9
+PRJ-020,Stonebridge Flyover Corridor,Road,Completed - Delayed,7,3,2,1,10.57,26,74,42.9
+PRJ-052,Falcon Point River Crossing Bridge,Bridge,Completed - Delayed,7,3,2,1,6.43,25,48,42.9
+PRJ-030,Thornfield Flyover Corridor,Road,Completed - Delayed,7,3,2,1,5.86,24,43,42.9
+PRJ-076,Oldmoor Gas Pipeline Section,Utility,Completed - Delayed,7,3,2,1,7.57,22,57,42.9
+PRJ-087,Windmere River Crossing Bridge,Bridge,Completed - Delayed,7,3,3,0,5.29,20,39,42.9
+PRJ-012,Marlowe Hospital Wing,Building,Completed - Delayed,7,3,3,0,5.29,16,43,42.9
+PRJ-029,Westhaven Gas Pipeline Section,Utility,Completed - Delayed,7,3,3,0,3.86,15,36,42.9
+PRJ-047,Oldmoor Cold Storage Complex,Industrial Facility,Completed - On Time,7,3,3,0,5.14,14,40,42.9
+PRJ-013,Sunvale Viaduct,Bridge,Completed - Delayed,7,2,0,2,17.86,74,130,28.6
+PRJ-086,Northgate Convention Centre,Building,Completed - Delayed,7,2,0,2,10.0,47,82,28.6
+PRJ-009,Tidewater University Library,Building,Completed - On Time,7,2,1,1,6.71,22,47,28.6
+PRJ-092,Eastmere Office Campus,Building,Completed - On Time,7,2,2,0,5.14,20,38,28.6
+PRJ-062,Oldmoor Convention Centre,Building,Completed - On Time,7,2,2,0,4.29,17,35,28.6
+PRJ-043,Elmstead Expressway Section,Road,Completed - On Time,7,2,2,0,3.14,9,26,28.6
+PRJ-014,Stonebridge Viaduct,Bridge,Completed - Delayed,7,2,2,0,0.0,8,15,28.6
+PRJ-019,Stonebridge Taxiway Upgrade,Airport,Completed - Delayed,7,1,0,1,8.43,81,81,14.3
+PRJ-055,Westhaven Office Campus,Building,Completed - Delayed,7,1,0,1,10.0,76,77,14.3
+PRJ-011,Kestrel Substation Complex,Industrial Facility,Completed - Delayed,7,1,1,0,-1.14,20,20,14.3
+PRJ-006,Copperfield Rail Overbridge,Bridge,Completed - Delayed,7,1,1,0,3.43,16,24,14.3
+PRJ-007,Redfern Office Campus,Building,Completed - On Time,7,1,1,0,2.0,13,23,14.3
+PRJ-002,Northgate Ring Road Extension,Road,Completed - On Time,7,1,1,0,3.57,9,29,14.3
+PRJ-042,Rookwood Commercial Tower,Building,Completed - On Time,7,1,1,0,0.86,8,15,14.3
+PRJ-078,Windmere Processing Plant,Industrial Facility,Completed - On Time,7,1,1,0,1.43,8,19,14.3
+PRJ-063,Silverbrook Hospital Wing,Building,Completed - On Time,7,1,1,0,-1.29,7,7,14.3
+PRJ-082,Larkspur Expressway Section,Road,Completed - On Time,7,0,0,0,1.57,6,19,0.0
+PRJ-089,Cedar Ridge Mixed-Use Block,Building,Completed - On Time,7,0,0,0,1.43,6,11,0.0
+PRJ-095,Silverbrook Arterial Road Upgrade,Road,Completed - On Time,7,0,0,0,-1.0,6,6,0.0
+PRJ-058,Greymoor Fabrication Works,Industrial Facility,Completed - On Time,7,0,0,0,0.71,5,11,0.0
+PRJ-069,Oakhurst Sewer Network Extension,Utility,Completed - On Time,7,0,0,0,0.29,5,9,0.0
+PRJ-001,Copperfield Viaduct,Bridge,Completed - On Time,7,0,0,0,0.86,4,10,0.0
+PRJ-077,Redfern Arterial Road Upgrade,Road,Completed - On Time,7,0,0,0,-0.71,4,7,0.0
+PRJ-060,Redfern Cold Storage Complex,Industrial Facility,Completed - On Time,7,0,0,0,-1.0,3,6,0.0
+PRJ-021,Redfern Bypass Highway,Road,Completed - On Time,7,0,0,0,-4.43,2,2,0.0
+PRJ-025,Fenwick Runway Rehabilitation,Airport,Completed - On Time,7,0,0,0,-4.14,2,2,0.0
+PRJ-032,Blackwater Estuary Bridge,Bridge,Completed - On Time,7,0,0,0,0.43,2,4,0.0
+PRJ-039,Lakemont Power Cable Corridor,Utility,Completed - On Time,7,0,0,0,-3.0,2,2,0.0
+PRJ-041,Tidewater Ring Road Extension,Road,Completed - On Time,7,0,0,0,-2.71,2,3,0.0
+PRJ-053,Cedar Ridge Residential Complex,Building,Completed - On Time,7,0,0,0,-1.14,2,3,0.0
+PRJ-081,Oldmoor Water Treatment Plant,Industrial Facility,Completed - On Time,7,0,0,0,-1.29,2,2,0.0
+PRJ-084,Elmstead Stormwater Drainage Upgrade,Utility,Completed - On Time,7,0,0,0,-1.71,2,3,0.0
+PRJ-096,Lakemont Expressway Section,Road,Completed - On Time,7,0,0,0,-1.14,2,2,0.0
+PRJ-037,Windmere Stormwater Drainage Upgrade,Utility,Completed - On Time,7,0,0,0,-3.14,1,1,0.0
+PRJ-080,Redfern Cargo Apron Development,Airport,Completed - On Time,7,0,0,0,-3.57,1,1,0.0
+PRJ-083,Sunvale Expressway Section,Road,Completed - On Time,7,0,0,0,-3.43,1,1,0.0
+PRJ-098,Quarry Hill Convention Centre,Building,Completed - On Time,7,0,0,0,-4.29,1,1,0.0
+PRJ-100,Ironvale Runway Rehabilitation,Airport,Completed - On Time,7,0,0,0,-3.29,1,1,0.0
+PRJ-023,Fenwick Ring Road Extension,Road,Completed - On Time,7,0,0,0,-2.86,0,0,0.0
+PRJ-051,Silverbrook Power Cable Corridor,Utility,Completed - On Time,7,0,0,0,-3.57,0,0,0.0
+PRJ-067,Larkspur Terminal Expansion,Airport,Completed - On Time,7,0,0,0,-0.86,0,0,0.0
+PRJ-072,Fenwick Power Cable Corridor,Utility,Completed - On Time,7,0,0,0,-1.86,0,0,0.0
+PRJ-094,Westhaven Bypass Highway,Road,Completed - On Time,7,0,0,0,-2.29,0,0,0.0
+PRJ-015,Ashgrove Water Treatment Plant,Industrial Facility,Completed - On Time,7,0,0,0,-5.0,-1,0,0.0
+PRJ-070,Kestrel Residential Complex,Building,Completed - On Time,7,0,0,0,-3.29,-1,0,0.0
+PRJ-079,Larkspur Water Main Replacement,Utility,Completed - On Time,7,0,0,0,-2.57,-1,0,0.0
+PRJ-026,Falcon Point Cable-Stayed Bridge,Bridge,Completed - On Time,7,0,0,0,-4.14,-2,0,0.0
+PRJ-057,Tidewater Processing Plant,Industrial Facility,Completed - On Time,7,0,0,0,-5.14,-2,0,0.0
+PRJ-065,Windmere Taxiway Upgrade,Airport,Completed - On Time,7,0,0,0,-4.86,-2,0,0.0
+PRJ-071,Elmstead Hospital Wing,Building,Completed - On Time,7,0,0,0,-4.57,-2,0,0.0
+PRJ-050,Briarwood Ring Road Extension,Road,Completed - On Time,7,0,0,0,-4.57,-3,0,0.0
+PRJ-035,Northgate Terminal Expansion,Airport,Completed - On Time,7,0,0,0,-6.29,-4,0,0.0

@@ -1,0 +1,51 @@
+train_rank,pattern_str,pattern_length,train_support,train_conf,train_lift,test_matches,test_support,test_conf,test_lift,test_med_lead_days
+1,Material Procurement Delay -> Drawing Revision -> Rework Required,3,0.1518,0.7529,2.1295,17,0.1214,0.4118,1.7469,316.0
+2,Material Procurement Delay -> Material Procurement Delay -> Quality Inspection Failure -> Material Inspection Failure,4,0.1625,0.7473,2.1134,15,0.1071,0.2667,1.1313,184.0
+3,Design Approval Delay -> Material Procurement Delay -> Material Procurement Delay -> Activity Rescheduling -> Material Inspection Failure,5,0.1589,0.7303,2.0656,20,0.1429,0.4,1.697,205.0
+4,Design Approval Delay -> Design Approval Delay -> Activity Rescheduling -> Weather Interruption -> Equipment Maintenance,5,0.1518,0.7294,2.063,17,0.1214,0.3529,1.4973,240.0
+5,Design Approval Delay -> Material Procurement Delay -> Material Procurement Delay -> Activity Rescheduling -> Equipment Maintenance,5,0.1554,0.7241,2.0481,22,0.1571,0.4545,1.9284,294.0
+6,Design Approval Delay -> Material Procurement Delay -> Activity Rescheduling -> Material Procurement Delay,4,0.1536,0.7209,2.039,29,0.2071,0.3103,1.3166,269.0
+7,Material Procurement Delay -> Reinspection -> Reduced Work Progress -> Activity Rescheduling,4,0.1589,0.7191,2.0338,13,0.0929,0.1538,0.6527,54.0
+8,Design Approval Delay -> Design Approval Delay -> Material Procurement Delay -> Activity Rescheduling -> Material Inspection Failure,5,0.1768,0.7172,2.0284,19,0.1357,0.5789,2.4561,162.0
+9,Material Procurement Delay -> Material Procurement Delay -> Material Procurement Delay -> Rework Required -> Material Inspection Failure,5,0.175,0.7143,2.0202,12,0.0857,0.5,2.1212,162.0
+10,Material Procurement Delay -> Material Procurement Delay -> Activity Rescheduling -> Material Inspection Failure -> Activity Rescheduling,5,0.1625,0.7143,2.0202,14,0.1,0.5,2.1212,184.0
+11,Material Procurement Delay -> Activity Rescheduling -> Material Procurement Delay -> Rework Required,4,0.1607,0.7111,2.0112,26,0.1857,0.3462,1.4685,261.5
+12,Material Procurement Delay -> Activity Rescheduling -> Material Procurement Delay -> Activity Rescheduling,4,0.1661,0.7097,2.0072,17,0.1214,0.3529,1.4973,251.0
+13,Material Procurement Delay -> Material Procurement Delay -> Resource Shortage -> Equipment Maintenance,4,0.1536,0.7093,2.0061,9,0.0643,0.2222,0.9428,408.0
+14,Material Procurement Delay -> Material Procurement Delay -> Reduced Work Progress -> Material Inspection Failure,4,0.1839,0.7087,2.0045,19,0.1357,0.4211,1.7863,173.0
+15,Drawing Revision -> Material Procurement Delay -> Resource Shortage -> Equipment Maintenance,4,0.1768,0.7071,1.9998,10,0.0714,0.3,1.2727,365.0
+16,Material Procurement Delay -> Equipment Maintenance -> Labour Shortage -> Reduced Work Progress,4,0.1518,0.7059,1.9964,31,0.2214,0.2258,0.958,167.0
+17,Design Approval Delay -> Design Approval Delay -> Activity Rescheduling -> Material Inspection Failure -> Activity Rescheduling,5,0.1625,0.7033,1.9891,18,0.1286,0.6111,2.5926,184.0
+18,Design Approval Delay -> Drawing Revision -> Material Procurement Delay -> Activity Rescheduling -> Material Inspection Failure,5,0.15,0.7024,1.9865,30,0.2143,0.3333,1.4141,232.0
+19,Design Approval Delay -> Design Approval Delay -> Activity Rescheduling -> Weather Interruption -> Labour Shortage,5,0.1554,0.7011,1.983,23,0.1643,0.3478,1.4756,170.0
+20,Drawing Revision -> Drawing Revision -> Design Approval Delay -> Site Work Interruption -> Material Inspection Failure,5,0.1661,0.6989,1.9768,17,0.1214,0.5882,2.4955,228.0
+21,Material Procurement Delay -> Material Procurement Delay -> Reinspection -> Reduced Work Progress,4,0.1661,0.6989,1.9768,18,0.1286,0.2222,0.9428,179.5
+22,Drawing Revision -> Material Procurement Delay -> Weather Interruption -> Resource Shortage -> Activity Rescheduling,5,0.1536,0.6977,1.9732,8,0.0571,0.375,1.5909,183.0
+23,Design Approval Delay -> Material Procurement Delay -> Activity Rescheduling -> Reduced Work Progress -> Activity Rescheduling,5,0.1536,0.6977,1.9732,24,0.1714,0.4167,1.7677,202.0
+24,Rework Required -> Material Procurement Delay -> Material Inspection Failure,3,0.1536,0.6977,1.9732,7,0.05,0.8571,3.6364,162.0
+25,Design Approval Delay -> Material Procurement Delay -> Activity Rescheduling -> Material Inspection Failure -> Activity Rescheduling,5,0.1643,0.6957,1.9675,23,0.1643,0.3913,1.6601,205.0
+26,Design Approval Delay -> Material Procurement Delay -> Material Procurement Delay -> Material Inspection Failure -> Resource Shortage,5,0.1518,0.6941,1.9632,12,0.0857,0.3333,1.4141,179.5
+27,Material Procurement Delay -> Activity Rescheduling -> Weather Interruption -> Equipment Maintenance,4,0.175,0.6939,1.9625,21,0.15,0.3333,1.4141,243.0
+28,Design Approval Delay -> Quality Inspection Failure -> Material Inspection Failure,3,0.1571,0.6932,1.9605,43,0.3071,0.2326,0.9866,170.0
+29,Activity Rescheduling -> Reduced Work Progress -> Material Inspection Failure,3,0.1571,0.6932,1.9605,33,0.2357,0.3636,1.5427,183.0
+30,Design Approval Delay -> Design Approval Delay -> Material Procurement Delay -> Weather Interruption -> Equipment Maintenance -> Weather Interruption,6,0.1625,0.6923,1.958,10,0.0714,0.3,1.2727,194.5
+31,Material Procurement Delay -> Resource Shortage -> Labour Shortage -> Activity Rescheduling,4,0.1625,0.6923,1.958,16,0.1143,0.1875,0.7955,196.0
+32,Site Work Interruption -> Quality Inspection Failure -> Material Inspection Failure,3,0.1679,0.6915,1.9557,43,0.3071,0.2326,0.9866,170.0
+33,Concrete Pouring Delay -> Activity Rescheduling -> Activity Rescheduling,3,0.15,0.6905,1.9529,24,0.1714,0.4583,1.9444,162.0
+34,Design Approval Delay -> Material Procurement Delay -> Quality Inspection Failure -> Material Inspection Failure,4,0.1554,0.6897,1.9505,31,0.2214,0.2258,0.958,204.0
+35,Design Approval Delay -> Site Work Interruption -> Equipment Maintenance -> Rework Required -> Activity Rescheduling,5,0.1554,0.6897,1.9505,21,0.15,0.4286,1.8182,163.0
+36,Drawing Revision -> Rework Required -> Activity Rescheduling -> Site Work Interruption,4,0.1607,0.6889,1.9484,16,0.1143,0.375,1.5909,194.0
+37,Material Procurement Delay -> Activity Rescheduling -> Reduced Work Progress -> Activity Rescheduling,4,0.1893,0.6887,1.9478,24,0.1714,0.4167,1.7677,202.0
+38,Drawing Revision -> Material Procurement Delay -> Resource Shortage -> Resource Shortage,4,0.1661,0.6882,1.9463,10,0.0714,0.2,0.8485,138.5
+39,Design Approval Delay -> Design Approval Delay -> Weather Interruption -> Resource Shortage,4,0.1661,0.6882,1.9463,20,0.1429,0.35,1.4848,136.5
+40,Material Procurement Delay -> Resource Shortage -> Resource Shortage,3,0.1821,0.6863,1.941,18,0.1286,0.1667,0.7071,188.5
+41,Drawing Revision -> Quality Inspection Failure -> Rework Required -> Activity Rescheduling,4,0.1536,0.686,1.9403,24,0.1714,0.2917,1.2374,174.5
+42,Concrete Pouring Delay -> Reduced Work Progress -> Activity Rescheduling,3,0.1536,0.686,1.9403,28,0.2,0.4286,1.8182,202.0
+43,Material Procurement Delay -> Material Procurement Delay -> Activity Rescheduling -> Material Inspection Failure,4,0.2214,0.6855,1.9387,20,0.1429,0.4,1.697,205.0
+44,Material Procurement Delay -> Material Procurement Delay -> Rework Required -> Reduced Work Progress -> Activity Rescheduling,5,0.1589,0.6854,1.9385,11,0.0786,0.4545,1.9284,251.0
+45,Reinspection -> Reduced Work Progress -> Activity Rescheduling,3,0.1929,0.6852,1.9379,21,0.15,0.4762,2.0202,141.0
+46,Drawing Revision -> Material Procurement Delay -> Material Procurement Delay -> Reduced Work Progress -> Material Inspection Failure,5,0.1643,0.6848,1.9368,15,0.1071,0.5333,2.2626,162.0
+47,Design Approval Delay -> Rework Required -> Reduced Work Progress -> Activity Rescheduling,4,0.1643,0.6848,1.9368,16,0.1143,0.5,2.1212,103.0
+48,Material Procurement Delay -> Weather Interruption -> Resource Shortage -> Activity Rescheduling,4,0.1643,0.6848,1.9368,12,0.0857,0.25,1.0606,197.0
+49,Material Procurement Delay -> Resource Shortage -> Equipment Maintenance,3,0.1982,0.6847,1.9365,19,0.1357,0.2105,0.8931,322.0
+50,Design Approval Delay -> Material Procurement Delay -> Activity Rescheduling -> Weather Interruption -> Equipment Maintenance,5,0.1696,0.6842,1.9351,21,0.15,0.3333,1.4141,243.0

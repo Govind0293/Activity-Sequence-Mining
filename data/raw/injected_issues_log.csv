@@ -1,0 +1,224 @@
+project_id,record_id,file,issue
+PRJ-001,PRJ-001-A003,activities.csv,missing wbs_code
+PRJ-002,PRJ-002#seq35,monitoring_events.csv,missing severity
+PRJ-003,PRJ-003#seq29,monitoring_events.csv,missing event_description
+PRJ-004,PRJ-004#seq5,monitoring_events.csv,missing severity
+PRJ-004,PRJ-004#seq17,monitoring_events.csv,missing event_description
+PRJ-004,PRJ-004#seq23,monitoring_events.csv,missing event_description
+PRJ-004,PRJ-004#seq42,monitoring_events.csv,missing event_description
+PRJ-004,PRJ-004#seq48,monitoring_events.csv,missing severity
+PRJ-004,PRJ-004#seq53,monitoring_events.csv,missing event_description
+PRJ-005,PRJ-005-A025,activities.csv,missing actual_start_date
+PRJ-006,PRJ-006#seq18,monitoring_events.csv,missing severity
+PRJ-006,PRJ-006#seq34,monitoring_events.csv,missing event_description
+PRJ-006,PRJ-006-A034,activities.csv,missing actual_start_date
+PRJ-007,PRJ-007#seq12,monitoring_events.csv,missing event_description
+PRJ-008,PRJ-008#seq19,monitoring_events.csv,missing event_description
+PRJ-008,PRJ-008-A008,activities.csv,missing wbs_code
+PRJ-008,PRJ-008-A021,activities.csv,missing wbs_code
+PRJ-008,PRJ-008-A030,activities.csv,missing wbs_code
+PRJ-008,PRJ-008-A053,activities.csv,missing wbs_code
+PRJ-009,PRJ-009#seq45,monitoring_events.csv,missing event_description
+PRJ-009,PRJ-009-A022,activities.csv,missing wbs_code
+PRJ-009,PRJ-009-A056,activities.csv,missing wbs_code
+PRJ-009,PRJ-009-A071,activities.csv,missing wbs_code
+PRJ-010,PRJ-010-A001,activities.csv,missing actual_start_date
+PRJ-010,PRJ-010-A044,activities.csv,missing actual_start_date
+PRJ-011,PRJ-011#seq7,monitoring_events.csv,missing severity
+PRJ-011,PRJ-011#seq18,monitoring_events.csv,missing event_description
+PRJ-012,PRJ-012#seq9,monitoring_events.csv,missing event_description
+PRJ-012,PRJ-012-A032,activities.csv,missing actual_finish_date and delay_days
+PRJ-012,PRJ-012-A036,activities.csv,missing actual_finish_date and delay_days
+PRJ-013,PRJ-013#seq29,monitoring_events.csv,missing event_description
+PRJ-013,PRJ-013-A002,activities.csv,missing wbs_code
+PRJ-013,PRJ-013-A020,activities.csv,missing actual_start_date
+PRJ-014,PRJ-014-A046,activities.csv,missing actual_finish_date and delay_days
+PRJ-015,PRJ-015#seq3,monitoring_events.csv,missing event_description
+PRJ-015,PRJ-015#seq27,monitoring_events.csv,missing severity
+PRJ-015,PRJ-015-A029,activities.csv,missing actual_finish_date and delay_days
+PRJ-016,PRJ-016#seq33,monitoring_events.csv,missing event_description
+PRJ-018,PRJ-018#seq6,monitoring_events.csv,missing event_description
+PRJ-018,PRJ-018#seq22,monitoring_events.csv,missing event_description
+PRJ-018,PRJ-018-A011,activities.csv,missing actual_start_date
+PRJ-019,PRJ-019#seq35,monitoring_events.csv,missing event_description
+PRJ-019,PRJ-019-A008,activities.csv,missing wbs_code
+PRJ-020,PRJ-020-A014,activities.csv,missing actual_finish_date and delay_days
+PRJ-021,PRJ-021-A025,activities.csv,missing actual_start_date
+PRJ-021,PRJ-021-A033,activities.csv,missing actual_start_date
+PRJ-021,PRJ-021-A047,activities.csv,missing actual_start_date
+PRJ-021,PRJ-021-A074,activities.csv,missing actual_finish_date and delay_days
+PRJ-023,PRJ-023#seq33,monitoring_events.csv,missing event_description
+PRJ-023,PRJ-023#seq37,monitoring_events.csv,missing severity
+PRJ-023,PRJ-023#seq38,monitoring_events.csv,missing event_description
+PRJ-024,PRJ-024#seq29,monitoring_events.csv,missing event_description
+PRJ-025,PRJ-025#seq1,monitoring_events.csv,missing event_description
+PRJ-025,PRJ-025#seq4,monitoring_events.csv,missing event_description
+PRJ-025,PRJ-025#seq8,monitoring_events.csv,missing event_description
+PRJ-025,PRJ-025-A006,activities.csv,missing wbs_code
+PRJ-025,PRJ-025-A067,activities.csv,missing actual_start_date
+PRJ-026,PRJ-026-A040,activities.csv,missing wbs_code
+PRJ-026,PRJ-026-A061,activities.csv,missing actual_start_date
+PRJ-027,PRJ-027#seq38,monitoring_events.csv,missing event_description
+PRJ-027,PRJ-027-A057,activities.csv,missing wbs_code
+PRJ-028,PRJ-028#seq17,monitoring_events.csv,missing event_description
+PRJ-028,PRJ-028#seq17,monitoring_events.csv,missing severity
+PRJ-028,PRJ-028-A035,activities.csv,missing wbs_code
+PRJ-029,PRJ-029#seq25,monitoring_events.csv,missing event_description
+PRJ-029,PRJ-029-A056,activities.csv,missing actual_finish_date and delay_days
+PRJ-029,PRJ-029-A068,activities.csv,missing actual_start_date
+PRJ-029,PRJ-029-A082,activities.csv,missing actual_start_date
+PRJ-030,PRJ-030#seq36,monitoring_events.csv,missing event_description
+PRJ-030,PRJ-030#seq36,monitoring_events.csv,missing severity
+PRJ-030,PRJ-030-A024,activities.csv,missing wbs_code
+PRJ-031,PRJ-031#seq4,monitoring_events.csv,missing event_description
+PRJ-031,PRJ-031#seq30,monitoring_events.csv,missing severity
+PRJ-031,PRJ-031-A045,activities.csv,missing wbs_code
+PRJ-033,PRJ-033-A025,activities.csv,missing actual_finish_date and delay_days
+PRJ-034,PRJ-034#seq35,monitoring_events.csv,missing severity
+PRJ-034,PRJ-034-A012,activities.csv,missing actual_start_date
+PRJ-034,PRJ-034-A041,activities.csv,missing actual_finish_date and delay_days
+PRJ-034,PRJ-034-A075,activities.csv,missing wbs_code
+PRJ-035,PRJ-035-A051,activities.csv,missing wbs_code
+PRJ-035,PRJ-035-A068,activities.csv,missing actual_start_date
+PRJ-035,PRJ-035-A087,activities.csv,missing actual_start_date
+PRJ-037,PRJ-037-A011,activities.csv,missing wbs_code
+PRJ-037,PRJ-037-A020,activities.csv,missing wbs_code
+PRJ-038,PRJ-038#seq3,monitoring_events.csv,missing severity
+PRJ-038,PRJ-038-A062,activities.csv,missing wbs_code
+PRJ-039,PRJ-039-A021,activities.csv,missing actual_finish_date and delay_days
+PRJ-039,PRJ-039-A032,activities.csv,missing wbs_code
+PRJ-039,PRJ-039-A041,activities.csv,missing wbs_code
+PRJ-039,PRJ-039-A059,activities.csv,missing actual_start_date
+PRJ-040,PRJ-040#seq13,monitoring_events.csv,missing severity
+PRJ-040,PRJ-040#seq39,monitoring_events.csv,missing event_description
+PRJ-040,PRJ-040-A037,activities.csv,missing actual_finish_date and delay_days
+PRJ-041,PRJ-041-A001,activities.csv,missing wbs_code
+PRJ-042,PRJ-042#seq22,monitoring_events.csv,missing severity
+PRJ-042,PRJ-042#seq47,monitoring_events.csv,missing event_description
+PRJ-042,PRJ-042-A034,activities.csv,missing actual_start_date
+PRJ-043,PRJ-043#seq1,monitoring_events.csv,missing severity
+PRJ-043,PRJ-043-A011,activities.csv,missing wbs_code
+PRJ-044,PRJ-044#seq4,monitoring_events.csv,missing event_description
+PRJ-045,PRJ-045#seq17,monitoring_events.csv,missing severity
+PRJ-045,PRJ-045#seq26,monitoring_events.csv,missing severity
+PRJ-045,PRJ-045-A004,activities.csv,missing actual_start_date
+PRJ-045,PRJ-045-A025,activities.csv,missing wbs_code
+PRJ-046,PRJ-046#seq21,monitoring_events.csv,missing event_description
+PRJ-046,PRJ-046-A017,activities.csv,missing wbs_code
+PRJ-046,PRJ-046-A032,activities.csv,missing actual_start_date
+PRJ-047,PRJ-047-A016,activities.csv,missing actual_start_date
+PRJ-047,PRJ-047-A067,activities.csv,missing wbs_code
+PRJ-047,PRJ-047-A072,activities.csv,missing wbs_code
+PRJ-048,PRJ-048#seq18,monitoring_events.csv,missing severity
+PRJ-048,PRJ-048#seq33,monitoring_events.csv,missing event_description
+PRJ-048,PRJ-048-A051,activities.csv,missing wbs_code
+PRJ-048,PRJ-048-A061,activities.csv,missing actual_start_date
+PRJ-049,PRJ-049#seq39,monitoring_events.csv,missing severity
+PRJ-049,PRJ-049#seq42,monitoring_events.csv,missing event_description
+PRJ-049,PRJ-049#seq47,monitoring_events.csv,missing severity
+PRJ-049,PRJ-049#seq57,monitoring_events.csv,missing severity
+PRJ-049,PRJ-049-A003,activities.csv,missing wbs_code
+PRJ-049,PRJ-049-A040,activities.csv,missing wbs_code
+PRJ-049,PRJ-049-A042,activities.csv,missing wbs_code
+PRJ-050,PRJ-050#seq12,monitoring_events.csv,missing event_description
+PRJ-051,PRJ-051-A040,activities.csv,missing actual_start_date
+PRJ-051,PRJ-051-A048,activities.csv,missing actual_start_date
+PRJ-052,PRJ-052-A002,activities.csv,missing wbs_code
+PRJ-052,PRJ-052-A064,activities.csv,missing wbs_code
+PRJ-053,PRJ-053#seq24,monitoring_events.csv,missing event_description
+PRJ-053,PRJ-053#seq29,monitoring_events.csv,missing event_description
+PRJ-055,PRJ-055-A041,activities.csv,actual_start earlier than predecessor actual_finish (FS violation)
+PRJ-055,PRJ-055#seq20,monitoring_events.csv,missing event_description
+PRJ-055,PRJ-055-A046,activities.csv,missing actual_start_date
+PRJ-056,PRJ-056-A086,activities.csv,missing actual_finish_date and delay_days
+PRJ-057,PRJ-057#seq3,monitoring_events.csv,missing severity
+PRJ-057,PRJ-057-A044,activities.csv,missing wbs_code
+PRJ-058,PRJ-058#seq9,monitoring_events.csv,missing event_description
+PRJ-058,PRJ-058-A059,activities.csv,missing actual_start_date
+PRJ-059,PRJ-059#seq29,monitoring_events.csv,missing event_description
+PRJ-059,PRJ-059-A032,activities.csv,missing wbs_code
+PRJ-059,PRJ-059-A048,activities.csv,missing wbs_code
+PRJ-060,PRJ-060-A010,activities.csv,missing actual_finish_date and delay_days
+PRJ-060,PRJ-060-A038,activities.csv,missing wbs_code
+PRJ-061,PRJ-061#seq26,monitoring_events.csv,missing event_description
+PRJ-061,PRJ-061#seq37,monitoring_events.csv,missing severity
+PRJ-061,PRJ-061-A002,activities.csv,missing wbs_code
+PRJ-061,PRJ-061-A009,activities.csv,missing actual_finish_date and delay_days
+PRJ-063,PRJ-063-A036,activities.csv,missing wbs_code
+PRJ-064,PRJ-064#seq20,monitoring_events.csv,missing severity
+PRJ-064,PRJ-064#seq27,monitoring_events.csv,missing event_description
+PRJ-064,PRJ-064-A032,activities.csv,missing actual_finish_date and delay_days
+PRJ-065,PRJ-065#seq39,monitoring_events.csv,missing event_description
+PRJ-065,PRJ-065-A034,activities.csv,missing wbs_code
+PRJ-066,PRJ-066#seq30,monitoring_events.csv,missing severity
+PRJ-066,PRJ-066-A088,activities.csv,missing wbs_code
+PRJ-067,PRJ-067#seq11,monitoring_events.csv,missing severity
+PRJ-067,PRJ-067#seq18,monitoring_events.csv,missing severity
+PRJ-067,PRJ-067#seq21,monitoring_events.csv,missing event_description
+PRJ-067,PRJ-067#seq26,monitoring_events.csv,missing event_description
+PRJ-067,PRJ-067#seq42,monitoring_events.csv,missing event_description
+PRJ-067,PRJ-067-A057,activities.csv,missing actual_start_date
+PRJ-068,PRJ-068#seq28,monitoring_events.csv,missing severity
+PRJ-068,PRJ-068#seq31,monitoring_events.csv,missing event_description
+PRJ-069,PRJ-069-A020,activities.csv,missing wbs_code
+PRJ-071,PRJ-071-A026,activities.csv,missing actual_start_date
+PRJ-071,PRJ-071-A052,activities.csv,missing actual_start_date
+PRJ-072,PRJ-072-A010,activities.csv,missing wbs_code
+PRJ-072,PRJ-072-A074,activities.csv,missing wbs_code
+PRJ-073,PRJ-073-A027,activities.csv,missing actual_start_date
+PRJ-074,PRJ-074-A016,activities.csv,missing actual_start_date
+PRJ-074,PRJ-074-A017,activities.csv,missing actual_finish_date and delay_days
+PRJ-074,PRJ-074-A039,activities.csv,missing actual_start_date
+PRJ-074,PRJ-074-A061,activities.csv,missing actual_start_date
+PRJ-075,PRJ-075#seq7,monitoring_events.csv,missing severity
+PRJ-075,PRJ-075#seq13,monitoring_events.csv,missing event_description
+PRJ-075,PRJ-075#seq15,monitoring_events.csv,missing severity
+PRJ-075,PRJ-075#seq29,monitoring_events.csv,missing event_description
+PRJ-076,PRJ-076-A060,activities.csv,missing actual_start_date
+PRJ-077,PRJ-077#seq7,monitoring_events.csv,missing severity
+PRJ-077,PRJ-077-A037,activities.csv,missing actual_start_date
+PRJ-078,PRJ-078#seq14,monitoring_events.csv,missing event_description
+PRJ-078,PRJ-078#seq22,monitoring_events.csv,missing event_description
+PRJ-079,PRJ-079#seq3,monitoring_events.csv,missing severity
+PRJ-080,PRJ-080-A012,activities.csv,missing actual_finish_date and delay_days
+PRJ-080,PRJ-080-A051,activities.csv,missing actual_start_date
+PRJ-081,PRJ-081#seq17,monitoring_events.csv,missing event_description
+PRJ-081,PRJ-081#seq35,monitoring_events.csv,missing event_description
+PRJ-082,PRJ-082#seq24,monitoring_events.csv,missing event_description
+PRJ-082,PRJ-082-A024,activities.csv,missing wbs_code
+PRJ-082,PRJ-082-A042,activities.csv,missing wbs_code
+PRJ-083,PRJ-083-A008,activities.csv,missing actual_finish_date and delay_days
+PRJ-084,PRJ-084#seq17,monitoring_events.csv,missing event_description
+PRJ-084,PRJ-084-A033,activities.csv,missing wbs_code
+PRJ-085,PRJ-085#seq19,monitoring_events.csv,missing event_description
+PRJ-085,PRJ-085-A035,activities.csv,missing actual_finish_date and delay_days
+PRJ-086,PRJ-086#seq19,monitoring_events.csv,missing event_description
+PRJ-086,PRJ-086-A041,activities.csv,missing wbs_code
+PRJ-086,PRJ-086-A052,activities.csv,missing wbs_code
+PRJ-088,PRJ-088#seq1,monitoring_events.csv,missing event_description
+PRJ-088,PRJ-088#seq19,monitoring_events.csv,missing event_description
+PRJ-089,PRJ-089#seq13,monitoring_events.csv,missing severity
+PRJ-089,PRJ-089-A025,activities.csv,missing wbs_code
+PRJ-090,PRJ-090-A010,activities.csv,missing actual_start_date
+PRJ-091,PRJ-091-A019,activities.csv,missing wbs_code
+PRJ-091,PRJ-091-A041,activities.csv,missing actual_start_date
+PRJ-091,PRJ-091-A062,activities.csv,missing actual_finish_date and delay_days
+PRJ-092,PRJ-092#seq12,monitoring_events.csv,missing event_description
+PRJ-092,PRJ-092-A070,activities.csv,missing actual_finish_date and delay_days
+PRJ-093,PRJ-093-A024,activities.csv,missing actual_finish_date and delay_days
+PRJ-094,PRJ-094-A039,activities.csv,missing actual_start_date
+PRJ-094,PRJ-094-A040,activities.csv,missing actual_start_date
+PRJ-095,PRJ-095#seq25,monitoring_events.csv,missing event_description
+PRJ-095,PRJ-095-A077,activities.csv,missing wbs_code
+PRJ-096,PRJ-096-A084,activities.csv,missing wbs_code
+PRJ-096,PRJ-096-A089,activities.csv,missing actual_start_date
+PRJ-097,PRJ-097-A010,activities.csv,missing wbs_code
+PRJ-098,PRJ-098-A013,activities.csv,missing wbs_code
+PRJ-098,PRJ-098-A064,activities.csv,missing wbs_code
+PRJ-098,PRJ-098-A065,activities.csv,missing actual_start_date
+PRJ-099,PRJ-099-A002,activities.csv,missing wbs_code
+PRJ-099,PRJ-099-A020,activities.csv,missing wbs_code
+PRJ-099,PRJ-099-A024,activities.csv,missing wbs_code
+PRJ-100,PRJ-100#seq22,monitoring_events.csv,missing severity
+PRJ-100,PRJ-100-A046,activities.csv,missing wbs_code
+PRJ-100,PRJ-100-A074,activities.csv,missing actual_start_date

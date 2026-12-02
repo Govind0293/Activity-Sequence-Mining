@@ -1,0 +1,101 @@
+project_id,project_name,project_type,location,planned_start_date,planned_finish_date,actual_finish_date,project_status,total_delay_days,data_label
+PRJ-001,Copperfield Viaduct,Bridge,Southbank Metro,2023-03-12,2024-10-13,2024-10-10,Completed - On Time,-3,SYNTHETIC
+PRJ-002,Northgate Ring Road Extension,Road,Highland Plateau,2021-10-24,2023-04-18,2023-04-21,Completed - On Time,3,SYNTHETIC
+PRJ-003,Brightwater Power Cable Corridor,Utility,Ironwood Valley,2023-01-22,2024-06-16,2024-06-28,Completed - Delayed,12,SYNTHETIC
+PRJ-004,Silverbrook Residential Complex,Building,Lakeshore Basin,2023-04-21,2025-01-20,2025-03-02,Completed - Delayed,41,SYNTHETIC
+PRJ-005,Sunvale Processing Plant,Industrial Facility,Cedar County,2022-12-10,2025-04-18,2025-04-23,Completed - On Time,5,SYNTHETIC
+PRJ-006,Copperfield Rail Overbridge,Bridge,Lakeshore Basin,2024-01-26,2025-04-14,2025-04-30,Completed - Delayed,16,SYNTHETIC
+PRJ-007,Redfern Office Campus,Building,Cedar County,2022-07-28,2023-07-02,2023-06-30,Completed - On Time,-2,SYNTHETIC
+PRJ-008,Halden Processing Plant,Industrial Facility,Port Halden,2021-12-31,2024-02-21,2024-02-24,Completed - On Time,3,SYNTHETIC
+PRJ-009,Tidewater University Library,Building,Riverbend Province,2020-07-19,2022-10-19,2022-10-20,Completed - On Time,1,SYNTHETIC
+PRJ-010,Rookwood Cargo Apron Development,Airport,Southbank Metro,2024-01-24,2025-07-05,2025-08-19,Completed - Delayed,45,SYNTHETIC
+PRJ-011,Kestrel Substation Complex,Industrial Facility,Northvale Region,2022-08-07,2024-07-27,2024-08-16,Completed - Delayed,20,SYNTHETIC
+PRJ-012,Marlowe Hospital Wing,Building,Lakeshore Basin,2023-07-13,2025-12-18,2026-01-03,Completed - Delayed,16,SYNTHETIC
+PRJ-013,Sunvale Viaduct,Bridge,Cedar County,2021-09-18,2024-01-14,2024-03-08,Completed - Delayed,54,SYNTHETIC
+PRJ-014,Stonebridge Viaduct,Bridge,Port Halden,2022-07-30,2023-11-08,2023-11-15,Completed - Delayed,7,SYNTHETIC
+PRJ-015,Ashgrove Water Treatment Plant,Industrial Facility,Highland Plateau,2020-10-17,2023-03-23,2023-03-15,Completed - On Time,-8,SYNTHETIC
+PRJ-016,Oldmoor Cable-Stayed Bridge,Bridge,Ironwood Valley,2022-01-09,2024-04-16,2024-05-08,Completed - Delayed,22,SYNTHETIC
+PRJ-017,Tidewater Rail Overbridge,Bridge,Southbank Metro,2022-10-10,2024-06-09,2024-06-27,Completed - Delayed,18,SYNTHETIC
+PRJ-018,Copperfield Stormwater Drainage Upgrade,Utility,Westhaven Coast,2023-02-04,2024-02-05,2024-03-30,Completed - Delayed,54,SYNTHETIC
+PRJ-019,Stonebridge Taxiway Upgrade,Airport,Southbank Metro,2023-02-23,2025-11-30,2026-02-19,Completed - Delayed,81,SYNTHETIC
+PRJ-020,Stonebridge Flyover Corridor,Road,Southbank Metro,2022-02-16,2022-11-01,2022-11-21,Completed - Delayed,20,SYNTHETIC
+PRJ-021,Redfern Bypass Highway,Road,Ironwood Valley,2020-02-17,2021-10-28,2021-10-21,Completed - On Time,-7,SYNTHETIC
+PRJ-022,Windmere Residential Complex,Building,Ironwood Valley,2024-07-31,2025-11-12,2025-11-25,Completed - Delayed,13,SYNTHETIC
+PRJ-023,Fenwick Ring Road Extension,Road,Northvale Region,2023-12-31,2025-10-08,2025-10-04,Completed - On Time,-4,SYNTHETIC
+PRJ-024,Redfern Water Main Replacement,Utility,Lakeshore Basin,2020-09-04,2022-01-03,2022-01-04,Completed - On Time,1,SYNTHETIC
+PRJ-025,Fenwick Runway Rehabilitation,Airport,Highland Plateau,2022-04-02,2024-12-09,2024-12-06,Completed - On Time,-3,SYNTHETIC
+PRJ-026,Falcon Point Cable-Stayed Bridge,Bridge,Cedar County,2023-05-13,2024-11-11,2024-11-05,Completed - On Time,-6,SYNTHETIC
+PRJ-027,Elmstead Runway Rehabilitation,Airport,Southbank Metro,2020-03-10,2022-08-11,2022-09-16,Completed - Delayed,36,SYNTHETIC
+PRJ-028,Oakhurst Bypass Highway,Road,Cedar County,2021-02-11,2021-11-28,2021-12-13,Completed - Delayed,15,SYNTHETIC
+PRJ-029,Westhaven Gas Pipeline Section,Utility,Riverbend Province,2022-03-31,2023-08-22,2023-08-30,Completed - Delayed,8,SYNTHETIC
+PRJ-030,Thornfield Flyover Corridor,Road,Southbank Metro,2023-04-30,2025-04-30,2025-05-24,Completed - Delayed,24,SYNTHETIC
+PRJ-031,Fenwick Office Campus,Building,Port Halden,2021-09-22,2023-06-11,2023-07-09,Completed - Delayed,28,SYNTHETIC
+PRJ-032,Blackwater Estuary Bridge,Bridge,Lakeshore Basin,2023-03-19,2025-07-29,2025-07-29,Completed - On Time,0,SYNTHETIC
+PRJ-033,Lakemont Substation Complex,Industrial Facility,Ironwood Valley,2022-01-03,2023-08-19,2023-10-01,Completed - Delayed,43,SYNTHETIC
+PRJ-034,Quarry Hill Processing Plant,Industrial Facility,Lakeshore Basin,2023-06-29,2026-01-15,2026-01-20,Completed - On Time,5,SYNTHETIC
+PRJ-035,Northgate Terminal Expansion,Airport,Riverbend Province,2023-11-17,2026-01-10,2025-12-31,Completed - On Time,-10,SYNTHETIC
+PRJ-036,Ashgrove Estuary Bridge,Bridge,Riverbend Province,2021-09-30,2024-07-09,2024-09-03,Completed - Delayed,56,SYNTHETIC
+PRJ-037,Windmere Stormwater Drainage Upgrade,Utility,Highland Plateau,2023-03-01,2024-02-03,2024-01-29,Completed - On Time,-5,SYNTHETIC
+PRJ-038,Quarry Hill Viaduct,Bridge,Port Halden,2022-06-23,2023-10-06,2023-10-15,Completed - Delayed,9,SYNTHETIC
+PRJ-039,Lakemont Power Cable Corridor,Utility,Eastmere District,2022-01-03,2023-01-28,2023-01-30,Completed - On Time,2,SYNTHETIC
+PRJ-040,Windmere Mixed-Use Block,Building,Port Halden,2022-11-17,2024-09-19,2024-11-29,Completed - Delayed,71,SYNTHETIC
+PRJ-041,Tidewater Ring Road Extension,Road,Lakeshore Basin,2024-03-31,2025-10-02,2025-09-23,Completed - On Time,-9,SYNTHETIC
+PRJ-042,Rookwood Commercial Tower,Building,Cedar County,2021-11-10,2023-11-26,2023-11-23,Completed - On Time,-3,SYNTHETIC
+PRJ-043,Elmstead Expressway Section,Road,Ironwood Valley,2023-03-12,2024-09-08,2024-09-12,Completed - On Time,4,SYNTHETIC
+PRJ-044,Greymoor Expressway Section,Road,Highland Plateau,2023-04-03,2023-11-15,2023-12-07,Completed - Delayed,22,SYNTHETIC
+PRJ-045,Kestrel University Library,Building,Eastmere District,2021-03-06,2022-11-10,2022-12-08,Completed - Delayed,28,SYNTHETIC
+PRJ-046,Oakhurst Processing Plant,Industrial Facility,Northvale Region,2020-02-05,2022-10-20,2022-10-21,Completed - On Time,1,SYNTHETIC
+PRJ-047,Oldmoor Cold Storage Complex,Industrial Facility,Port Halden,2021-07-24,2022-06-27,2022-06-26,Completed - On Time,-1,SYNTHETIC
+PRJ-048,Blackwater Cold Storage Complex,Industrial Facility,Riverbend Province,2022-09-08,2024-07-26,2024-08-14,Completed - Delayed,19,SYNTHETIC
+PRJ-049,Ashgrove Office Campus,Building,Cedar County,2020-03-10,2022-04-22,2022-05-26,Completed - Delayed,34,SYNTHETIC
+PRJ-050,Briarwood Ring Road Extension,Road,Westhaven Coast,2022-11-06,2024-01-31,2024-01-28,Completed - On Time,-3,SYNTHETIC
+PRJ-051,Silverbrook Power Cable Corridor,Utility,Cedar County,2024-12-22,2026-03-15,2026-03-09,Completed - On Time,-6,SYNTHETIC
+PRJ-052,Falcon Point River Crossing Bridge,Bridge,Cedar County,2022-06-02,2024-05-11,2024-05-18,Completed - Delayed,7,SYNTHETIC
+PRJ-053,Cedar Ridge Residential Complex,Building,Northvale Region,2022-11-11,2024-05-12,2024-05-11,Completed - On Time,-1,SYNTHETIC
+PRJ-054,Redfern Cable-Stayed Bridge,Bridge,Southbank Metro,2021-01-04,2022-08-29,2022-10-01,Completed - Delayed,33,SYNTHETIC
+PRJ-055,Westhaven Office Campus,Building,Lakeshore Basin,2022-06-17,2024-04-02,2024-06-17,Completed - Delayed,76,SYNTHETIC
+PRJ-056,Kestrel Flyover Corridor,Road,Southbank Metro,2022-03-27,2023-08-24,2023-08-28,Completed - On Time,4,SYNTHETIC
+PRJ-057,Tidewater Processing Plant,Industrial Facility,Cedar County,2021-02-15,2023-03-23,2023-03-14,Completed - On Time,-9,SYNTHETIC
+PRJ-058,Greymoor Fabrication Works,Industrial Facility,Port Halden,2022-04-09,2024-09-07,2024-09-12,Completed - On Time,5,SYNTHETIC
+PRJ-059,Quarry Hill Mixed-Use Block,Building,Eastmere District,2020-06-19,2021-06-21,2021-06-30,Completed - Delayed,9,SYNTHETIC
+PRJ-060,Redfern Cold Storage Complex,Industrial Facility,Port Halden,2021-03-20,2023-11-14,2023-11-17,Completed - On Time,3,SYNTHETIC
+PRJ-061,Sunvale Bypass Highway,Road,Northvale Region,2023-06-03,2025-06-27,2025-10-09,Completed - Delayed,104,SYNTHETIC
+PRJ-062,Oldmoor Convention Centre,Building,Cedar County,2024-05-22,2025-04-08,2025-04-13,Completed - On Time,5,SYNTHETIC
+PRJ-063,Silverbrook Hospital Wing,Building,Northvale Region,2021-03-17,2022-04-28,2022-04-21,Completed - On Time,-7,SYNTHETIC
+PRJ-064,Greymoor Processing Plant,Industrial Facility,Eastmere District,2020-06-06,2021-11-24,2021-11-26,Completed - On Time,2,SYNTHETIC
+PRJ-065,Windmere Taxiway Upgrade,Airport,Cedar County,2020-07-14,2022-08-20,2022-08-16,Completed - On Time,-4,SYNTHETIC
+PRJ-066,Dunmore Office Campus,Building,Port Halden,2021-02-11,2022-11-13,2022-12-17,Completed - Delayed,34,SYNTHETIC
+PRJ-067,Larkspur Terminal Expansion,Airport,Eastmere District,2020-03-14,2022-04-21,2022-04-17,Completed - On Time,-4,SYNTHETIC
+PRJ-068,Redfern Rail Overbridge,Bridge,Port Halden,2020-12-22,2022-12-06,2023-03-03,Completed - Delayed,87,SYNTHETIC
+PRJ-069,Oakhurst Sewer Network Extension,Utility,Northvale Region,2024-12-11,2025-09-02,2025-08-30,Completed - On Time,-3,SYNTHETIC
+PRJ-070,Kestrel Residential Complex,Building,Lakeshore Basin,2022-04-03,2024-01-28,2024-01-23,Completed - On Time,-5,SYNTHETIC
+PRJ-071,Elmstead Hospital Wing,Building,Westhaven Coast,2023-02-21,2024-03-25,2024-03-17,Completed - On Time,-8,SYNTHETIC
+PRJ-072,Fenwick Power Cable Corridor,Utility,Eastmere District,2020-10-08,2021-09-16,2021-09-14,Completed - On Time,-2,SYNTHETIC
+PRJ-073,Eastmere Cable-Stayed Bridge,Bridge,Eastmere District,2022-12-27,2025-06-30,2025-06-30,Completed - On Time,0,SYNTHETIC
+PRJ-074,Ironvale Water Main Replacement,Utility,Lakeshore Basin,2024-04-22,2024-12-15,2025-01-05,Completed - Delayed,21,SYNTHETIC
+PRJ-075,Redfern Viaduct,Bridge,Port Halden,2022-04-04,2024-09-17,2024-10-01,Completed - Delayed,14,SYNTHETIC
+PRJ-076,Oldmoor Gas Pipeline Section,Utility,Westhaven Coast,2023-05-29,2024-01-01,2024-01-18,Completed - Delayed,17,SYNTHETIC
+PRJ-077,Redfern Arterial Road Upgrade,Road,Highland Plateau,2021-06-15,2022-01-16,2022-01-11,Completed - On Time,-5,SYNTHETIC
+PRJ-078,Windmere Processing Plant,Industrial Facility,Ironwood Valley,2023-07-22,2025-08-04,2025-08-02,Completed - On Time,-2,SYNTHETIC
+PRJ-079,Larkspur Water Main Replacement,Utility,Southbank Metro,2023-07-03,2024-05-24,2024-05-18,Completed - On Time,-6,SYNTHETIC
+PRJ-080,Redfern Cargo Apron Development,Airport,Highland Plateau,2023-01-10,2025-08-20,2025-08-13,Completed - On Time,-7,SYNTHETIC
+PRJ-081,Oldmoor Water Treatment Plant,Industrial Facility,Northvale Region,2020-01-31,2022-07-11,2022-07-06,Completed - On Time,-5,SYNTHETIC
+PRJ-082,Larkspur Expressway Section,Road,Port Halden,2025-01-06,2025-10-14,2025-10-19,Completed - On Time,5,SYNTHETIC
+PRJ-083,Sunvale Expressway Section,Road,Northvale Region,2022-08-18,2023-09-30,2023-09-27,Completed - On Time,-3,SYNTHETIC
+PRJ-084,Elmstead Stormwater Drainage Upgrade,Utility,Westhaven Coast,2021-11-08,2022-06-07,2022-06-05,Completed - On Time,-2,SYNTHETIC
+PRJ-085,Tidewater Water Main Replacement,Utility,Port Halden,2020-02-20,2020-09-11,2020-09-27,Completed - Delayed,16,SYNTHETIC
+PRJ-086,Northgate Convention Centre,Building,Lakeshore Basin,2020-01-16,2021-10-13,2021-11-17,Completed - Delayed,35,SYNTHETIC
+PRJ-087,Windmere River Crossing Bridge,Bridge,Westhaven Coast,2020-10-29,2021-11-29,2021-12-07,Completed - Delayed,8,SYNTHETIC
+PRJ-088,Ironvale Terminal Expansion,Airport,Lakeshore Basin,2023-11-14,2025-03-02,2025-04-03,Completed - Delayed,32,SYNTHETIC
+PRJ-089,Cedar Ridge Mixed-Use Block,Building,Cedar County,2021-10-08,2022-07-15,2022-07-15,Completed - On Time,0,SYNTHETIC
+PRJ-090,Ashgrove Processing Plant,Industrial Facility,Ironwood Valley,2021-11-11,2023-06-20,2023-07-22,Completed - Delayed,32,SYNTHETIC
+PRJ-091,Lakemont Sewer Network Extension,Utility,Port Halden,2025-05-16,2026-02-15,2026-03-22,Completed - Delayed,35,SYNTHETIC
+PRJ-092,Eastmere Office Campus,Building,Highland Plateau,2023-11-23,2025-10-28,2025-11-02,Completed - On Time,5,SYNTHETIC
+PRJ-093,Northgate Commercial Tower,Building,Cedar County,2021-09-10,2023-05-18,2023-05-25,Completed - Delayed,7,SYNTHETIC
+PRJ-094,Westhaven Bypass Highway,Road,Cedar County,2021-05-29,2021-12-16,2021-12-13,Completed - On Time,-3,SYNTHETIC
+PRJ-095,Silverbrook Arterial Road Upgrade,Road,Lakeshore Basin,2024-10-11,2025-07-14,2025-07-14,Completed - On Time,0,SYNTHETIC
+PRJ-096,Lakemont Expressway Section,Road,Cedar County,2022-03-01,2023-05-28,2023-05-25,Completed - On Time,-3,SYNTHETIC
+PRJ-097,Harrowgate Water Main Replacement,Utility,Northvale Region,2020-07-12,2021-09-12,2021-09-22,Completed - Delayed,10,SYNTHETIC
+PRJ-098,Quarry Hill Convention Centre,Building,Westhaven Coast,2021-11-26,2023-11-08,2023-11-02,Completed - On Time,-6,SYNTHETIC
+PRJ-099,Eastmere Residential Complex,Building,Highland Plateau,2022-02-25,2024-04-03,2024-04-27,Completed - Delayed,24,SYNTHETIC
+PRJ-100,Ironvale Runway Rehabilitation,Airport,Ironwood Valley,2023-09-27,2025-04-07,2025-04-02,Completed - On Time,-5,SYNTHETIC

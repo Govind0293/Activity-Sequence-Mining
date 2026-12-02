@@ -1,0 +1,13 @@
+Sequences (project x milestone): 700 | baseline P(significant delay) = 0.330 | lookback = 120 d
+
+pattern        n_seq  support   conf  lift med_lead_d
+P1 Material       56    0.037   0.46  1.41         74
+P2 Design         55    0.027   0.35  1.05         79
+P3 Equipment      52    0.036   0.48  1.46         82
+P4 Labour         51    0.050   0.69  2.08         79
+P5 Quality        36    0.027   0.53  1.60         74
+
+Any pattern present: 203 sequences, P(delay | any) = 0.48 vs P(delay | none) = 0.27
+Projects with a significantly delayed milestone: 64; of these, with NO pattern anywhere: 10
+Projects with >=1 pattern but NO significant milestone delay: 31
+Baseline milestone-slip count: 231 of 700 milestones (33.0%)
