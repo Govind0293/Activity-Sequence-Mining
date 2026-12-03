@@ -1,0 +1,50 @@
+name: Deploy project site to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'index.html'
+      - 'assets/**'
+      - 'outputs/**'
+      - '.nojekyll'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Assemble static site
+        shell: bash
+        run: |
+          mkdir -p _site/assets _site/outputs/step7_prefixspan _site/outputs/step8_early_warning _site/outputs/step9_validation _site/outputs/eda_charts
+          cp index.html .nojekyll _site/
+          cp assets/site.css _site/assets/
+          cp outputs/step7_prefixspan/step7_prefixspan_frequent_sequences.png _site/outputs/step7_prefixspan/
+          cp outputs/step8_early_warning/step8_early_warning_lift_and_leadtime.png _site/outputs/step8_early_warning/
+          cp outputs/step9_validation/step9_multi_baseline_comparison.png _site/outputs/step9_validation/
+          cp outputs/eda_charts/04_milestone_delay_distribution.png _site/outputs/eda_charts/
+      - name: Upload site files
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

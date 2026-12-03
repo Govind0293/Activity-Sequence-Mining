@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="An educational project exploring how sequences of project monitoring events can help flag infrastructure milestone delays." />
+  <title>Activity Sequence Mining | Project</title>
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark">AS</span> Activity Sequence Mining</a>
+    <nav><a href="#method">How it works</a><a href="#findings">Findings</a><a href="#validation">Validation</a><a class="nav-cta" href="https://github.com/Govind0293/Activity-Sequence-Mining">View source ↗</a></nav>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="live-dot"></span> DATA MINING · INFRASTRUCTURE PROJECTS</p>
+        <h1>Spot the sequence.<br><em>See risk sooner.</em></h1>
+        <p class="lede">A student project that looks at the order of monitoring events to find patterns linked with late project milestones.</p>
+        <div class="hero-actions"><a class="button primary" href="#method">Explore the project <span>↓</span></a><a class="button quiet" href="https://github.com/Govind0293/Activity-Sequence-Mining">Browse code ↗</a></div>
+        <p class="note">For learning and demonstration. The included project data is synthetic.</p>
+      </div>
+      <div class="sequence-card" aria-label="Example event sequence">
+        <div class="card-top"><span>EXAMPLE EVENT TRAIL</span><span class="pill">IN TIME ORDER</span></div>
+        <div class="event"><span class="event-num">01</span><span class="event-dot blue"></span><div><b>Design approval delay</b><small>Design stage</small></div></div>
+        <div class="connector"></div>
+        <div class="event"><span class="event-num">02</span><span class="event-dot violet"></span><div><b>Material procurement delay</b><small>Procurement stage</small></div></div>
+        <div class="connector"></div>
+        <div class="event"><span class="event-num">03</span><span class="event-dot orange"></span><div><b>Activity rescheduling</b><small>Execution stage</small></div></div>
+        <div class="connector"></div>
+        <div class="event"><span class="event-num">04</span><span class="event-dot red"></span><div><b>Inspection failure</b><small>Quality stage</small></div></div>
+        <div class="card-foot"><span>PrefixSpan searches many trails like this</span><span>↗</span></div>
+      </div>
+    </section>
+    <section class="metrics-band"><div class="wrap metrics"><div><strong>100</strong><span>synthetic projects</span></div><div><strong>700</strong><span>milestone sequences</span></div><div><strong>15%</strong><span>minimum pattern support</span></div><div><strong>7 days</strong><span>delay label threshold</span></div></div></section>
+    <section class="section wrap" id="method">
+      <div class="section-heading"><div><p class="eyebrow">THE METHOD</p><h2>From raw events to warning patterns</h2></div><p>Each milestone gets a timeline of project events that happened by its planned date. The mining step looks for event groups that repeat in the same order.</p></div>
+      <div class="steps">
+        <article><span class="step-number">01</span><h3>Prepare the data</h3><p>Clean project, activity, event and milestone tables. Mark a milestone delayed when it is at least 7 days late.</p></article>
+        <article><span class="step-number">02</span><h3>Build sequences</h3><p>Sort the events by date and combine them into a chronological sequence for each project milestone.</p></article>
+        <article><span class="step-number">03</span><h3>Mine with PrefixSpan</h3><p>Find event patterns that appear in at least 15% of the sequences. Events must be in order, but may have other events between them.</p></article>
+        <article><span class="step-number">04</span><h3>Rank and validate</h3><p>Compare each pattern’s delay rate with the overall rate, then check promising patterns on projects held out from mining.</p></article>
+      </div>
+    </section>
+    <section class="section findings" id="findings"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">WHAT THE PATTERNS SAY</p><h2>Repeated event trails can flag higher risk</h2></div><p>Support tells how often a trail appears. Confidence is the delayed share among matching milestones. Lift compares that share to the overall delay rate.</p></div>
+      <div class="feature-grid">
+        <article class="pattern-card"><div class="pattern-head"><span class="pill risk">TOP EXPLORATORY PATTERN</span><span class="rank">01 / 9,386</span></div><div class="pattern-flow"><span>Design approval<br>delay</span><i>→</i><span>Design approval<br>delay</span><i>→</i><span>Material procurement<br>delay</span><i>→</i><span>Activity<br>rescheduling</span><i>→</i><span>Material inspection<br>failure</span></div><div class="pattern-stats"><div><strong>16.9%</strong><small>support · 118 matches</small></div><div><strong>69.5%</strong><small>confidence · 82 delayed</small></div><div><strong>2.11×</strong><small>lift over 33% baseline</small></div><div><strong>178.5 d</strong><small>median lead for delayed cases</small></div></div><p class="fineprint">Exploratory result measured on the full dataset. It shows association, not cause.</p></article>
+        <article class="chart-card"><div class="chart-title"><div><p class="eyebrow">ANALYSIS OUTPUT</p><h3>Warning pattern overview</h3></div><span class="chart-icon">↗</span></div><img src="outputs/step8_early_warning/step8_early_warning_lift_and_leadtime.png" alt="Chart comparing warning-pattern lift and lead time"></article>
+      </div>
+      <div class="chart-row"><article class="chart-card"><div class="chart-title"><div><p class="eyebrow">SEQUENCE MINING</p><h3>Frequent event sequences</h3></div></div><img src="outputs/step7_prefixspan/step7_prefixspan_frequent_sequences.png" alt="Frequent sequences found with PrefixSpan"></article><article class="chart-card"><div class="chart-title"><div><p class="eyebrow">DATA OVERVIEW</p><h3>Milestone delay distribution</h3></div></div><img src="outputs/eda_charts/04_milestone_delay_distribution.png" alt="Milestone delay distribution chart"></article></div>
+    </div></section>
+    <section class="section wrap" id="validation">
+      <div class="section-heading"><div><p class="eyebrow">A FAIRER CHECK</p><h2>Can patterns work on unseen projects?</h2></div><p>Projects—not individual milestones—were split, so milestones from the same project do not leak into both groups.</p></div>
+      <div class="validation-grid"><div class="validation-intro"><div class="split"><div><strong>80</strong><span>projects to mine</span></div><div class="split-line"></div><div><strong>20</strong><span>unseen test projects</span></div></div><p>PrefixSpan patterns were learned from the training projects and checked on 140 milestones from held-out projects.</p><p class="fineprint">Results can vary by pattern and threshold. Since the data is synthetic, treat this as a method demonstration rather than a real-world forecast.</p></div><div class="chart-card validation-chart"><div class="chart-title"><div><p class="eyebrow">HELD-OUT COMPARISON</p><h3>Model performance</h3></div></div><img src="outputs/step9_validation/step9_multi_baseline_comparison.png" alt="Held-out performance comparison across project delay models"></div></div>
+      <div class="takeaway"><span class="takeaway-mark">i</span><p><b>How to read this:</b> the sequence rules can provide earlier signals because they use the order of events. A prior-slip rule can classify well too, but it relies on an earlier milestone already being late. A pattern is a clue for review, not proof of what caused a delay.</p></div>
+    </section>
+    <section class="section wrap resources"><div><p class="eyebrow">EXPLORE FURTHER</p><h2>Reproduce the analysis</h2><p>Run the Python pipeline and Streamlit dashboard locally using the instructions in the repository.</p></div><div class="resource-links"><a href="https://github.com/Govind0293/Activity-Sequence-Mining/blob/main/README.md">Read the setup guide <span>↗</span></a><a href="https://github.com/Govind0293/Activity-Sequence-Mining/tree/main/src/infra_pipeline/stages">Explore analysis stages <span>↗</span></a><a href="https://github.com/Govind0293/Activity-Sequence-Mining/tree/main/outputs">Browse charts and results <span>↗</span></a></div></section>
+  </main>
+  <footer><div class="wrap footer-content"><a class="brand" href="#top"><span class="brand-mark">AS</span> Activity Sequence Mining</a><span>Student research demonstration · Synthetic data</span><a href="https://github.com/Govind0293/Activity-Sequence-Mining">GitHub ↗</a></div></footer>
+</body>
+</html>
